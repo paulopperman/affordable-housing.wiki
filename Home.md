@@ -5,3 +5,4 @@ The initial goal of this is to acquire data of affordable housing options and pr
 Data sources:
 
 [Affordable Housing Online](https://affordablehousingonline.com/affordable-housing-data)
+[HUD Low Income Housing Database](https://lihtc.huduser.gov/)
